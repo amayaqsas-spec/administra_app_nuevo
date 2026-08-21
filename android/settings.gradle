@@ -1,0 +1,2 @@
+rootProject.name = "administra_app_nuevo"
+include ":app"
